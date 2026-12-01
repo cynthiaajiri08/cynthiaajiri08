@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Cynthia Unwe Ajiri 👋
 
-<!--
-**cynthiaajiri08/cynthiaajiri08** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Cybersecurity Analyst** from Nigeria, building skills to help people and companies stay safe online.
 
-Here are some ideas to get you started:
+## About me
+Currently studying cybersecurity with PluralCode Academy and now building hands-on projects
+- Web development background (trained in 2020)
+- Strong in marketing, sales, and learning new skills fast
+- Tools: Microsoft Word, PowerPoint, CorelDRAW
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+- Home lab and security tool practice
+- Documenting what I learn in this GitHub
+
+## Projects
+Coming soon. Check my repositories!
+
+## Connect with me
+- Email: hailey.ajiri@icloud.com
